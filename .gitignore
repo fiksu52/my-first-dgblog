@@ -1,10 +1,4 @@
 # Python-generated files
-__pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
 
 # Virtual environments
 .venv
@@ -13,7 +7,6 @@ myenv/
 venv/
 
 # Datenbank
-db.sqlite3
 
 # Static Ordner im Projektverzeichnis
 /static/
